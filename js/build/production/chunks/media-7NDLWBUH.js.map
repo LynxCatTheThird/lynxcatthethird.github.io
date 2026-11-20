@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../browser/modules/media.js"],
+  "sourcesContent": ["// SPDX-License-Identifier: Apache-2.0\n// Dragonfly \u9879\u76EE\u4FEE\u6539\uFF1B\u6765\u6E90\u3001\u539F\u4F5C\u8005\u7F72\u540D\u4E0E\u7B2C\u4E09\u65B9\u8BB8\u53EF\u89C1 NOTICE\u3002\nconst addPhotoFigcaption = $article => {\n  if (!GLOBAL_CONFIG.isPhotoFigcaption) return\n  $article.querySelectorAll('img').forEach(item => {\n    if (item.nextElementSibling?.classList.contains('img-alt')) return\n    const altValue = item.title || item.alt\n    if (!altValue) return\n    const ele = document.createElement('div')\n    ele.className = 'img-alt text-center'\n    ele.textContent = altValue\n    item.insertAdjacentElement('afterend', ele)\n  })\n}\n\nconst runLightbox = $article => {\n  dragonfly.loadLightbox($article.querySelectorAll('img:not(.no-lightbox)'))\n}\n\nexport const mountMedia = article => {\n  addPhotoFigcaption(article)\n  runLightbox(article)\n}\n"],
+  "mappings": ";AAEA,IAAMA,EAAqBC,GAAY,CAChC,cAAc,mBACnBA,EAAS,iBAAiB,KAAK,EAAE,QAAQC,GAAQ,CAC/C,GAAIA,EAAK,oBAAoB,UAAU,SAAS,SAAS,EAAG,OAC5D,IAAMC,EAAWD,EAAK,OAASA,EAAK,IACpC,GAAI,CAACC,EAAU,OACf,IAAMC,EAAM,SAAS,cAAc,KAAK,EACxCA,EAAI,UAAY,sBAChBA,EAAI,YAAcD,EAClBD,EAAK,sBAAsB,WAAYE,CAAG,CAC5C,CAAC,CACH,EAEMC,EAAcJ,GAAY,CAC9B,UAAU,aAAaA,EAAS,iBAAiB,uBAAuB,CAAC,CAC3E,EAEaK,EAAaC,GAAW,CACnCP,EAAmBO,CAAO,EAC1BF,EAAYE,CAAO,CACrB",
+  "names": ["addPhotoFigcaption", "$article", "item", "altValue", "ele", "runLightbox", "mountMedia", "article"]
+}
