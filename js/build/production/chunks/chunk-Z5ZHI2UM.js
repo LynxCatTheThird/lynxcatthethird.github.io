@@ -1,3 +1,0 @@
-/*! Dragonfly | Apache-2.0；原作者与第三方许可见随附 licenses/dragonfly/NOTICE。 */
-var i=(e,{onOpen:s,onClose:l}={})=>{let n,o=!1,p=t=>{let r=e.getBoundingClientRect();return t.target===e&&(t.clientX<r.left||t.clientX>r.right||t.clientY<r.top||t.clientY>r.bottom)},c=()=>{e.open&&e.close()};return dragonfly.addAppEventListener(e,"pointerdown",t=>{o=p(t)}),dragonfly.addAppEventListener(e,"click",t=>{o&&p(t)&&c()}),dragonfly.addAppEventListener(e,"close",()=>{e.open||(l?.(),n?.isConnected&&document.activeElement!==n&&n.focus({preventScroll:!0}),n=null)}),dragonfly.addAppEventListener(document,"theme:page-leave",c),{open:()=>{e.open||(n=document.activeElement,e.showModal(),s?.())},close:c}};export{i as a};
-//# sourceMappingURL=chunk-Z5ZHI2UM.js.map

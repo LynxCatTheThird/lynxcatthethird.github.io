@@ -18,9 +18,15 @@ https://github.com/Molunerfinn/hexo-theme-melody
 
 - source/css/_third-party/normalize.min.css：normalize.css 8.0.1，
   Nicolas Gallagher、Jonathan Neal；MIT，见 LICENSES/normalize-MIT.txt。
-- browser/search/local-search.js：参考 hexo-generator-searchdb 的搜索实现，
-  theme-next；由 Butterfly 和 Dragonfly 修改。MIT 原文见 LICENSES/searchdb-MIT.txt。
-  https://github.com/next-theme/hexo-generator-searchdb
+- browser/search/minisearch-core.js、browser/search/minisearch.js：内置轻量搜索实现打包了
+  minisearch（Luca Ongaro）；MIT 原文见 LICENSES/minisearch-MIT.txt。
+  https://github.com/lucaong/minisearch
+- browser/search/fuse-core.js、browser/search/fuse.js：内置模糊搜索实现打包了
+  Fuse.js（Kiro Risk）；Apache-2.0 原文见 LICENSES/fuse-Apache-2.0.txt。
+  https://github.com/krisk/Fuse
+- scripts/generators/search.js、browser/search/pagefind.js：内置分片搜索使用 Pagefind Node API
+  并在启用 pagefind 时随站点输出其浏览器运行时与 WASM 分片；MIT 原文见 LICENSES/pagefind-MIT.txt。
+  https://github.com/Pagefind/pagefind
 - scripts/tag/note.js、scripts/tag/tabs.js：保留上游对 hexo-theme-next 的来源说明
   和 Jerry 的修改署名。早期 NexT 的 MIT 许可见 LICENSES/next-MIT.txt。
   https://github.com/iissnan/hexo-theme-next
@@ -37,5 +43,5 @@ Dragonfly 项目调整了配色和显示尺寸，并从 SVG 生成 ICO；保留�
 许可正文见 LICENSES/lorc-CC-BY-3.0.txt，文件说明见图像旁的 .license 文件。
 
 外部组件的名称、许可与作者归各自项目所有；依赖版本和文件路径见
-package.json 与 plugins.yml。butterfly-extsrc 是外部组件包的真实名称。
+package.json 与 plugins.yml。
 本文件用于说明来源与署名，不改变任何许可证条款，也不表示上游为本分支背书。
