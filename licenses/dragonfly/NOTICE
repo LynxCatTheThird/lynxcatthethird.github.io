@@ -31,6 +31,10 @@ https://github.com/Molunerfinn/hexo-theme-melody
 - scripts/common/shiki.js、scripts/filters/shiki.js：内置构建期代码高亮使用
   Shiki（Pine Wu、Anthony Fu 及贡献者）；MIT 原文见 LICENSES/shiki-MIT.txt。
   https://github.com/shikijs/shiki
+- scripts/common/encrypt.js、styles/features/encrypt.css：内置加密锁盒的 Xray
+  双线水波 SVG 输入动效改编自 Codrops TextInputEffects（"Nao"，Codrops）与
+  hexo-blog-encrypt 的 xray 样式（MIT）。
+  https://github.com/codrops/TextInputEffects
 
 项目标志
 
