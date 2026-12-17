@@ -16,8 +16,6 @@ https://github.com/Molunerfinn/hexo-theme-melody
 
 保留的第三方代码
 
-- source/css/_third-party/normalize.min.css：normalize.css 8.0.1，
-  Nicolas Gallagher、Jonathan Neal；MIT，见 LICENSES/normalize-MIT.txt。
 - browser/search/minisearch-core.js、browser/search/minisearch.js：内置轻量搜索实现打包了
   minisearch（Luca Ongaro）；MIT 原文见 LICENSES/minisearch-MIT.txt。
   https://github.com/lucaong/minisearch
@@ -30,8 +28,9 @@ https://github.com/Molunerfinn/hexo-theme-melody
 - scripts/tag/note.js、scripts/tag/tabs.js：保留上游对 hexo-theme-next 的来源说明
   和 Jerry 的修改署名。早期 NexT 的 MIT 许可见 LICENSES/next-MIT.txt。
   https://github.com/iissnan/hexo-theme-next
-- source/css/_highlight/prismjs/diff.styl：包含 Prism 与 Prism Themes
-  配色规则的适配；MIT 原文及署名见 LICENSES/prism-MIT.txt 和 prism-themes-MIT.txt。
+- scripts/common/shiki.js、scripts/filters/shiki.js：内置构建期代码高亮使用
+  Shiki（Pine Wu、Anthony Fu 及贡献者）；MIT 原文见 LICENSES/shiki-MIT.txt。
+  https://github.com/shikijs/shiki
 
 项目标志
 

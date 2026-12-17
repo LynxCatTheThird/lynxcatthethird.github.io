@@ -1,6 +1,5 @@
 https://www.lynx3.me/vercel.json
 https://www.lynx3.me/policy/
-https://www.lynx3.me/article/53963325/
 https://www.lynx3.me/article/a36a68fc/
 https://www.lynx3.me/categories/
 https://www.lynx3.me/policy/ai/
@@ -8,7 +7,6 @@ https://www.lynx3.me/article/79618b21/
 https://www.lynx3.me/article/44f754a7/
 https://www.lynx3.me/article/94f34087/
 https://www.lynx3.me/article/221c1cb4/
-https://www.lynx3.me/article/975b2385/
 https://www.lynx3.me/owo.json
 https://www.lynx3.me/tags/
 https://www.lynx3.me/about/
