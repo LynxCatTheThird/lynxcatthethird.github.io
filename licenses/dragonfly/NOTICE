@@ -14,7 +14,7 @@ Butterfly 的历史基础是 Molunerfinn 及贡献者维护的 hexo-theme-melody
 https://github.com/Molunerfinn/hexo-theme-melody
 历史 MIT 许可见 LICENSES/melody-MIT.txt（2017 年初始版本）。
 
-保留的第三方代码
+随分发物包含的第三方代码
 
 - browser/search/minisearch-core.js、browser/search/minisearch.js：内置轻量搜索实现打包了
   minisearch（Luca Ongaro）；MIT 原文见 LICENSES/minisearch-MIT.txt。
@@ -28,13 +28,6 @@ https://github.com/Molunerfinn/hexo-theme-melody
 - scripts/tag/note.js、scripts/tag/tabs.js：保留上游对 hexo-theme-next 的来源说明
   和 Jerry 的修改署名。早期 NexT 的 MIT 许可见 LICENSES/next-MIT.txt。
   https://github.com/iissnan/hexo-theme-next
-- scripts/common/shiki.js、scripts/filters/shiki.js：内置构建期代码高亮使用
-  Shiki（Pine Wu、Anthony Fu 及贡献者）；MIT 原文见 LICENSES/shiki-MIT.txt。
-  https://github.com/shikijs/shiki
-- scripts/common/encrypt.js、styles/features/encrypt.css：内置加密锁盒的 Xray
-  双线水波 SVG 输入动效改编自 Codrops TextInputEffects（"Nao"，Codrops）与
-  hexo-blog-encrypt 的 xray 样式（MIT）。
-  https://github.com/codrops/TextInputEffects
 
 项目标志
 
@@ -45,6 +38,6 @@ https://creativecommons.org/licenses/by/3.0/
 Dragonfly 项目调整了配色和显示尺寸，并从 SVG 生成 ICO；保留原图形路径。
 许可正文见 LICENSES/lorc-CC-BY-3.0.txt，文件说明见图像旁的 .license 文件。
 
-外部组件的名称、许可与作者归各自项目所有；依赖版本和文件路径见
-package.json 与 plugins.yml。
+其余构建期依赖、外部组件的名称、许可与作者归各自项目所有，详见 package.json、
+plugins.yml 与 docs/acknowledgments.md。
 本文件用于说明来源与署名，不改变任何许可证条款，也不表示上游为本分支背书。
