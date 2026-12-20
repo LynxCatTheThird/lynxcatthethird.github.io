@@ -28,6 +28,10 @@ https://github.com/Molunerfinn/hexo-theme-melody
 - scripts/tag/note.js、scripts/tag/tabs.js：保留上游对 hexo-theme-next 的来源说明
   和 Jerry 的修改署名。早期 NexT 的 MIT 许可见 LICENSES/next-MIT.txt。
   https://github.com/iissnan/hexo-theme-next
+- scripts/common/icons.js、tools/build.cjs：默认 icons.mode: svg 在构建期按需从
+  @fortawesome/fontawesome-free 提取已用图标的 SVG 路径（图标本体采用 CC BY 4.0，
+  代码采用 MIT，Copyright Fonticons, Inc.）。
+  https://fontawesome.com/license/free
 
 项目标志
 
